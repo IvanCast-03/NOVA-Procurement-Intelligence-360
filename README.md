@@ -89,15 +89,16 @@ The project includes validation checks for:
 - Executive report documenting methodology, findings, limitations, and recommendations.
 ## Repository Structure
 
-```text
 NOVA-Procurement-Intelligence-360/
 ├── README.md
-├── 01_Project_Overview/
 ├── 02_SQL/
+│   ├── Database_Schema.sql
+│   ├── Master_Data.sql
+│   ├── Operational_Transactions.sql
+│   └── SQL_Analytics.sql
 ├── 03_PowerBI/
-├── 04_Data_Quality/
-└── 05_Documentation/
-```
+│   └── NOVA_Procurement_Intelligence_360_Dashboard.pdf
+└── NOVA Executive Report.docx
 
 ## Important Disclaimer
 
