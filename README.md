@@ -85,8 +85,8 @@ The project includes validation checks for:
 - SQL scripts for schema creation, master data, and operational transactions.
 - SQL analytical queries.
 - Power BI dashboard with five analytical pages.
+- [View Power BI Dashboard (PDF)](03_PowerBI/NOVA_Procurement_Intelligence_360_Dashboard.pdf)
 - Executive report documenting methodology, findings, limitations, and recommendations.
-
 ## Repository Structure
 
 ```text
