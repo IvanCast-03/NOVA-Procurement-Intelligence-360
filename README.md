@@ -87,18 +87,16 @@ The project includes validation checks for:
 - Power BI dashboard with five analytical pages.
 - [View Power BI Dashboard (PDF)](03_PowerBI/NOVA_Procurement_Intelligence_360_Dashboard.pdf)
 - Executive report documenting methodology, findings, limitations, and recommendations.
-## Repository Structure
 
-NOVA-Procurement-Intelligence-360/
-├── README.md
-├── 02_SQL/
-│   ├── Database_Schema.sql
-│   ├── Master_Data.sql
-│   ├── Operational_Transactions.sql
-│   └── SQL_Analytics.sql
-├── 03_PowerBI/
-│   └── NOVA_Procurement_Intelligence_360_Dashboard.pdf
-└── NOVA Executive Report.docx
+## Technical Resources
+
+Additional technical resources are maintained in a private repository and are available upon request for technical review.
+
+The private repository includes:
+- **Power BI:** Editable `.pbix` report.
+- **MySQL:** Complete database backup (`.sql`).
+
+These resources provide additional technical insight into the project's data model, database structure, and business intelligence implementation.
 
 ## Important Disclaimer
 
